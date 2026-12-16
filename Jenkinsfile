@@ -25,7 +25,7 @@ pipeline {
 
         stage('Run Application') {
             steps {
-                bat '"C:\\Users\\manasvi\\AppData\\Local\\Programs\\Python\\Python313\\python.exe" app.py'
+                bat '"C:\\Users\\manasvi\\AppData\\Local\\Programs\\Python\\Python313\\python.exe" -m py_compile app.py'
             }
         }
     }
